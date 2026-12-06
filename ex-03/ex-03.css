@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    /* padding: 20px; */
+}
+
+/* Khối footer nền tối trên màn hình lớn: 2 cột x 2 hàng */
+.site-footer {
+    background-color: #222222;
+    color: #e0e0e0;
+    padding: 28px 36px;
+    /* max-width: 960px; */
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 90px;
+    row-gap: 16px;
+}
+
+.footer-item {
+    font-size: 13px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+/* Khi co màn hình về điện thoại: 1 cột x 4 hàng xếp dọc */
+@media screen and (max-width: 767px) {
+    .site-footer {
+        padding: 32px 28px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+    }
+}
