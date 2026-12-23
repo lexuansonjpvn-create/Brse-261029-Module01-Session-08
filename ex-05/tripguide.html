@@ -7,287 +7,64 @@
   <link rel="stylesheet" href="./tripguide.css" />
 </head>
 <body>
-  <header class="top-header">
-    <div class="header-inner">
+  <div class="page-wrapper">
+    <header class="top-header">
       <div class="brand">
-        <span class="brand-badge">✈</span>
+        <span class="brand-icon">✈</span>
         <span class="brand-name">TripGuide</span>
       </div>
 
-      <div class="header-right">
+      <div class="header-actions">
         <span class="currency">USD</span>
         <span class="flag" aria-hidden="true">🇺🇸</span>
-        <button class="notif-btn" type="button" aria-label="Notifications">
-          🔔
-          <span class="notif-badge">1</span>
-        </button>
-        <div class="user-profile">
+        <button class="icon-btn" type="button" aria-label="Notifications">🔔</button>
+        <img
+          class="avatar"
+          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80"
+          alt="User profile"
+        />
+      </div>
+    </header>
+
+    <main class="booking-container">
+      <h1 class="page-title">Confirm your Book</h1>
+
+      <section class="tour-section">
+        <h2 class="section-title">Your tour</h2>
+
+        <div class="info-box">
+          <div class="info-content">
+            <span class="info-label">Date</span>
+            <strong class="info-value">June 27 - 30, 2020</strong>
+          </div>
+          <button class="edit-btn" type="button" aria-label="Edit date">✎</button>
+        </div>
+
+        <div class="info-box">
+          <div class="info-content">
+            <span class="info-label">Traveller</span>
+            <strong class="info-value">1 Passenger</strong>
+          </div>
+          <button class="edit-btn" type="button" aria-label="Edit traveller">✎</button>
+        </div>
+      </section>
+
+      <section class="hotel-card">
+        <h3 class="hotel-title">Switzerland Hotels and Places to Stay</h3>
+        <div class="rating-row">
+          <span class="star">★</span>
+          <span class="rating-score">4.8</span>
+          <span class="review-count">(122 reviews)</span>
+        </div>
+
+        <div class="hotel-image-wrap">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXYZ3xOPzdG2w5CxLp1WHJmklgsSUQgHj4Ja4Z31UKtLNATyH4MAn0WD-s&s=10"
-            alt="Delower"
-            class="avatar"
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+            alt="Switzerland Hotels and Places to Stay"
           />
-          <span class="user-name">Delower</span>
-          <span class="chevron">▾</span>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main class="page-container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="#">Home</a>
-      <span>&gt;</span>
-      <a href="#">Hotel list</a>
-      <span>&gt;</span>
-      <a href="#">Hotel details</a>
-      <span>&gt;</span>
-      <span class="current">Confirm and pay</span>
-    </nav>
-
-    <h1 class="page-title">Confirm your Book</h1>
-
-    <div class="booking-layout">
-      <!-- Your tour -->
-      <section class="tour-area">
-        <h2 class="section-heading">Your tour</h2>
-
-        <div class="tour-card">
-          <div>
-            <div class="tour-label">Date</div>
-            <div class="tour-value">June 27 - 30, 2020</div>
-          </div>
-          <button class="edit-icon-btn" type="button" aria-label="Edit date">✎</button>
-        </div>
-
-        <div class="tour-card">
-          <div>
-            <div class="tour-label">Traveller</div>
-            <div class="tour-value">1 Passenger</div>
-          </div>
-          <button class="edit-icon-btn" type="button" aria-label="Edit traveller">✎</button>
         </div>
       </section>
-
-      <!-- Hotel summary & Booked details -->
-      <aside class="summary-area">
-        <div class="summary-card">
-          <h2 class="hotel-name">Switzerland Hotels and Places to Stay</h2>
-
-          <div class="rating-line">
-            <span class="star-icon">★</span>
-            <strong>4.8</strong>
-            <span class="muted">(122 reviews)</span>
-          </div>
-
-          <div class="property-photo">
-            <img
-              src="https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=900&q=80"
-              alt="Switzerland Hotels and Places to Stay"
-            />
-          </div>
-
-          <p class="room-meta">1 bedroom &nbsp;+&nbsp; 1 private room</p>
-
-          <hr class="divider" />
-
-          <div class="stay-meta-grid">
-            <div>
-              <div class="meta-label">Check in</div>
-              <div class="meta-value">June 27, 2020</div>
-            </div>
-            <div>
-              <div class="meta-label">Check out</div>
-              <div class="meta-value">June 30, 2020</div>
-            </div>
-            <div class="guest-col">
-              <div class="meta-label">Guest</div>
-              <div class="meta-value">2 guests</div>
-            </div>
-          </div>
-
-          <h3 class="booked-title">Booked details</h3>
-
-          <div class="price-list">
-            <div class="price-row">
-              <span class="price-label">$119 &nbsp;+&nbsp; 5nights</span>
-              <span class="price-amount">$833</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Ocupancy text and fee</span>
-              <span class="price-amount">-$125</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Service free</span>
-              <span class="price-amount">$103</span>
-            </div>
-            <div class="price-row total-row">
-              <span>Total</span>
-              <span>$833</span>
-            </div>
-          </div>
-
-          <a href="#" class="report-link">Report this property</a>
-        </div>
-      </aside>
-
-      <!-- Credit Cards & Payment Form -->
-      <section class="payment-area">
-        <h2 class="section-heading">Creadit Cards</h2>
-
-        <div class="payment-methods">
-          <button class="method-pill active" type="button" aria-label="Mastercard">
-            <span class="mc-circles">
-              <span class="mc-red"></span>
-              <span class="mc-yellow"></span>
-            </span>
-            <span class="check-badge">✓</span>
-          </button>
-          <button class="method-pill" type="button" aria-label="PayPal">
-            <span class="paypal-text">PayPal</span>
-          </button>
-          <button class="method-pill" type="button" aria-label="VISA">
-            <span class="visa-text">VISA</span>
-          </button>
-          <button class="method-pill" type="button" aria-label="American Express">
-            <span class="amex-text">AMERICAN EXPRESS</span>
-          </button>
-        </div>
-
-        <div class="saved-cards-row">
-          <div class="saved-card card-blue">
-            <div class="saved-card-top">
-              <span class="chip"></span>
-              <button class="more-dots" type="button" aria-label="Card options">⋮</button>
-            </div>
-            <div class="card-number-preview">8948 &nbsp;xxxx &nbsp;xxxx &nbsp;7894</div>
-            <div class="saved-card-bottom">
-              <span class="holder-name">Holder Name</span>
-              <span class="mc-mini">
-                <span class="mc-red"></span>
-                <span class="mc-yellow"></span>
-              </span>
-            </div>
-          </div>
-
-          <div class="saved-card card-green">
-            <div class="saved-card-top">
-              <span class="chip"></span>
-              <button class="more-dots" type="button" aria-label="Card options">⋮</button>
-            </div>
-            <div class="card-number-preview">8948 &nbsp;xxxx &nbsp;xxxx &nbsp;7894</div>
-            <div class="saved-card-bottom">
-              <span class="holder-name">Holder Name</span>
-              <span class="visa-mini">VISA</span>
-            </div>
-          </div>
-        </div>
-
-        <br class="card-form" onsubmit="event.preventDefault();">
-          <div class="form-group">
-            <label for="card-number">Card Number</label>
-            <div class="input-with-icon verified">
-              <input
-                id="card-number"
-                type="text"
-                value="5884 6241 4444 3333"
-              />
-              <span class="input-check">✓</span>
-            </div>
-          </div>
-
-          <div class="form-row-2">
-            <div class="form-group">
-              <label for="expiry-date">Expiry Date</label>
-              <input
-                id="expiry-date"
-                type="text"
-                placeholder="MM / YY"
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="cvc-cvv">CVC/CVV</label>
-              <input
-                id="cvc-cvv"
-                type="password"
-                placeholder="****"
-              />
-            </div>
-          </div>
-
-          <label class="checkbox-row">
-            <input type="checkbox" checked />
-            <span>Save Card</span>
-          </label>
-        </br>
-          <button type="submit" class="submit-btn">Confirm and reserve</button>
-        </form>
-      </section>
-    </div>
-
-    <!-- Newsletter Banner -->
-    <section class="offer-banner" aria-label="Get our pro offers">
-      <div class="offer-text">
-        <h2>Get our pro offers</h2>
-        <p>Create a visual identity for your company, and an overall brand</p>
-      </div>
-      <form class="offer-form" onsubmit="event.preventDefault();">
-        <input type="email" placeholder="Enter email ..." aria-label="Email address" />
-        <button type="submit">Subscribe</button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand-col">
-        <div class="brand">
-          <span class="brand-badge">✈</span>
-          <span class="brand-name">TripGuide</span>
-        </div>
-        <p class="footer-desc">
-          This is the team that specializes in making sure in the find it a your interior looks cool
-        </p>
-        <div class="theme-switcher" aria-label="Theme switcher">
-          <button type="button" class="theme-btn active" aria-label="Light mode">☀</button>
-          <button type="button" class="theme-btn" aria-label="Dark mode">☾</button>
-        </div>
-      </div>
-
-      <div class="footer-col">
-        <h3>Services</h3>
-        <ul>
-          <li><a href="#">Travel Booking</a></li>
-          <li><a href="#">Flight Booking</a></li>
-          <li><a href="#">Car Booking</a></li>
-          <li><a href="#">Fivestar Hotel</a></li>
-          <li><a href="#">Traveling</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Support</h3>
-        <ul>
-          <li><a href="#">Account</a></li>
-          <li><a href="#">Legal</a></li>
-          <li><a href="#">Contact</a></li>
-          <li><a href="#">Terms &amp; Condition</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Business</h3>
-        <ul>
-          <li><a href="#">Success</a></li>
-          <li><a href="#">About Locato</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Information</a></li>
-          <li><a href="#">Travel Guide</a></li>
-        </ul>
-      </div>
-    </div>
-  </footer>
+    </main>
+  </div>
 </body>
 </html>
